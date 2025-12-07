@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color: aqua;
+    }
+    #image img {
+        width: 160px;
+    }
+
+    #container {
+        width: 95vw;
+        margin: 0 2.5vw;
+        padding: 5px;
+        border: 1px solid rgb(202, 202, 202);
+        border-radius: 7px;
+        background-color: rgb(250, 244, 244);
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+    }
+
+    #list {
+        display: flex;
+        list-style-type: none;
+        align-self: center;
+        gap: 30px;
+    }
+
+    #buttons {
+        display: flex;
+        align-self: center;
+        justify-content: center;
+        gap: 10px;
+        margin: 10px;
+    }
+
+    #globe img {
+        width: 16px;
+    }
+
+    #search img {
+        width: 20px;
+    }
+
+    #buttons button {
+        background-color: rgba(255, 217, 0, 0.884);
+        width: 120px;
+        height: 40px;
+        border: 2px solid rgb(228, 224, 224);
+        border-radius: 10px;
+    }
+
+    #second {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 17px;
+    }
+
+    #search {
+        margin: 0px 15px;
+    }
+
+    #middle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 70px;
+        gap: 40px;
+
+    }
+
+    #first {
+        font-size: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        font-family: sans-serif;
+    }
+
+    #first img {
+        height: 50px;
+    }
+
+    #seconds {
+        color: grey;
+        font-size: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #third button {
+        background-color: rgba(255, 217, 0, 0.884);
+        border-radius: 10px;
+        border: none;
+        padding: 15px;
+        height: 50px;
+        width: 300px;
+        font-size: 15px;
+    }
+
+    #fourth img {
+        height: 50px;
+    }
+
+    #fourth {
+        color: grey;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        font-size: 20px;
+    }
+
+    #fourths {
+        color: grey;
+        font-size: 25px;
+    }
+
+    lower {
+        margin: 0px 2.5vw;
+        display: grid;
+        grid-template-columns: 30vw 30vw 30vw;
+        gap: 2.5vw;
+    }
+
+    .lower {
+        background-color: rgb(235, 234, 229);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 30vw;
+        height: 200px;
+        gap: 10px;
+        border-radius: 10px;
+    }
+
+    #ek {
+        font-size: 20px;
+        font-family: sans-serif;
+        font-weight: 550;
+    }
+
+    #dui {
+        font-size: 18px;
+        font-family: sans-serif;
+        font-weight: 550;
+    }
+
+    #tin {
+        border: none;
+        width: 35%;
+        height: 17%;
+        font-size: 14px;
+        border-radius: 8px;
+        background-color: rgba(255, 217, 0, 0.884);
+    }
+
+    #char {
+        font-size: 10px;
+    }
+
+    #pach {
+        font-size: 8px;
+    }
+</style>
+
+<body>
+    <header>
+        <nav>
+            <div id="container">
+                <div id="image">
+                    <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/UE_Site-Logo.png">
+                </div>
+                <ul id="list">
+                    <li>Products</li>
+                    <li>Pricing</li>
+                    <li>Resources</li>
+                    <li>Our company</li>
+                </ul>
+                <div id="second">
+                    <div id="buttons">
+                        <button><a href="ue_allinone.exe"> Download </a></button>
+                    </div>
+                    <div id="globe">
+                        <img
+                            src="https://static.vecteezy.com/system/resources/previews/028/579/743/non_2x/globe-symbol-world-sign-planet-earth-in-circle-outline-globe-vector.jpg">
+                        <span>English</span>
+                    </div>
+                    <div id="search">
+                        <img
+                            src="data:image/png;base64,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">
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <middle>
+        <div id="middle">
+            <div id="first">
+                <span></span>Download UltraEdit for Windows</span>
+                <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/image-1-1-1.svg" alt="">
+            </div>
+            <div id="seconds">
+                <div>Download and try UltraEdit before you buy it! This download</div>
+                <div>includes the full Windows version of the ext editor.</div>
+            </div>
+            <div id="third">
+                <button>
+                   <a href="ue_allinone.exe">Download Mac or Linux version</a><b> -> </b>
+                </button>
+            </div>
+            <div id="fourth">
+                <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/UE_logo_icon_white_bkg_256x256-3-1.png">
+                <div id="fourths">Download UltraEdit</div>v2025.1 (released 2025-10-10) | Latest changes
+            </div>
+        </div>
+    </middle>
+    <lower>
+        <div class="lower">
+            <span id="ek">English</span>
+            <span id="dui">Includes all languages</span>
+            <button id="tin"><a href="ue_allinone.exe">Download 64-bit</a></button>
+            <span id="char">SHA256</span>
+            <span id="pach">64B95FA0C6F64CD3B6AD19A01AA74E4F303CC12C3B96F1AA129E0F632D8A1C8D</span>
+        </div>
+        <div class="lower">
+            <span id="ek">Deutsch</span>
+            <span id="dui">German</span>
+            <button id="tin"><a href="ue_allinone.exe">Download 64-bit</a></button>
+            <span id="char">SHA256</span>
+            <span id="pach">E28CD2AD874AF70FA19F40EA38B0CF6D713428B48C1E8071BF29346F22E471AF</span>
+        </div>
+        <div class="lower">
+            <span id="ek">Italiano</span>
+            <span id="dui">Italian</span>
+            <button id="tin"><a href="ue_allinone.exe">Download 64-bit</a></button>
+            <span id="char">SHA256</span>
+            <span id="pach">2151AE87669109ABFF9C59D649B6A1DFBE5248887B30197EF030073D7A0541AA</span>
+        </div>
+        <div class="lower">
+            <span id="ek">Español</span>
+            <span id="dui">Spanish</span>
+            <button id="tin"><a href="ue_allinone.exe">Download 64-bit</a></button>
+            <span id="char">SHA256</span>
+            <span id="pach">310133F6E6106FC5CB2F773C15F3C6CF11078EE2010341A5689CFF89A5249E26</span>
+        </div>
+        <div class="lower">
+            <span id="ek">français</span>
+            <span id="dui">French</span>
+            <button id="tin"><a href="ue_allinone.exe">Download 64-bit</a></button>
+            <span id="char">SHA256</span>
+            <span id="pach">CDE2BD23594A0F64FA917DA7CD6DA2DC0D7DA87707BF52F85C6EBD42C5740069</span>
+        </div>
+        <div class="lower">
+            <span id="ek">Português brasileiro</span>
+            <span id="dui">Brazilian Portuguese</span>
+            <button id="tin"><a href="ue_allinone.exe">Download 64-bit</a></button>
+            <span id="char">SHA256</span>
+            <span id="pach">78393C287890798FF5F1AC5FF47D0804CA33C5657BEAC363670D2880DF7249AF</span>
+        </div>
+        <div class="lower">
+            <span id="ek">日本 </span>
+            <span id="dui">Japanese</span>
+            <button id="tin"><a href="ue_allinone.exe">Download 64-bit</a></button>
+            <span id="char">SHA256</span>
+            <span id="pach">0A74B5BAC442664B2316CB2F93D0F0C0B6F29D0644C41A3BFA32F57AC6DBEA0B</span>
+        </div>
+        <div class="lower">
+            <span id="ek">한국어 </span>
+            <span id="dui">Korean</span>
+            <button id="tin"><a href="ue_allinone.exe">Download 64-bit</a></button>
+            <span id="char">SHA256</span>
+            <span id="pach">FF5E739331D6888C5C41C49755DE772F9009FDFC617CA5E467895AF9E25496DF</span>
+        </div>
+        <div class="lower">
+            <span id="ek">华语 </span>
+            <span id="dui">Chinese</span>
+            <button id="tin"><a href="ue_allinone.exe">Download 64-bit</a></button>
+            <span id="char">SHA256</span>
+            <span id="pach">0343A265060AED77D311FAA96E7B78234E37497F46687D1C8724F1D63AB9B113</span>
+        </div>
+        <div class="lower">
+            <span id="ek">華語 </span>
+            <span id="dui">Traditional Chinese</span>
+            <button id="tin"><a href="ue_allinone.exe">Download 64-bit</a></button>
+            <span id="char">SHA256</span>
+            <span id="pach">FF56F6098FC6D8E897D8EB6378CFA245C048C37D6A92BCF59224CC82A4107297</span>
+        </div>
+
+    </lower>
+</body>
+
+</html>
